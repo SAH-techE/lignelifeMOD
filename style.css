@@ -1,0 +1,206 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f7f9fa;
+    color: #333;
+    line-height: 1.6;
+    /* Bloque la sélection utilisateur au niveau CSS */
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+}
+
+.whatsapp-top-bar {
+    background-color: #25D366; 
+    color: #ffffff;            
+    text-align: center;
+    padding: 12px;
+    font-size: 0.95rem;
+    font-weight: 800;
+}
+
+.main-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background-color: white;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.logo {
+    font-size: 1.6rem;
+    font-weight: bold;
+    color: #00a884;
+    cursor: pointer;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #666;
+    margin: 0 15px;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.nav-links a:hover, .nav-links a.active {
+    color: #00a884;
+}
+
+.subscribe-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.btn-youtube-subscribe {
+    background-color: #cc0000; 
+    color: white;
+    border: none;
+    padding: 10px 24px;
+    border-radius: 24px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 0.95rem;
+}
+
+.bell-emoji {
+    font-size: 1.3rem;
+    display: none; 
+    animation: ringBell 0.15s ease-in-out infinite alternate;
+}
+
+@keyframes ringBell {
+    0% { transform: rotate(-15deg); }
+    100% { transform: rotate(15deg); }
+}
+
+.hero-section {
+    background-color: #00d2ff; 
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.hero-content h1 {
+    font-size: 2.8rem;
+    margin-bottom: 20px;
+}
+
+.btn-primary {
+    background-color: white;
+    color: #00d2ff;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 25px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.content-container {
+    display: flex;
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 20px;
+    gap: 40px;
+}
+
+.single-col {
+    flex-direction: column;
+    max-width: 800px;
+}
+
+.left-column { flex: 2; }
+.right-column { flex: 1; display: flex; flex-direction: column; gap: 25px; }
+
+.info-card, .legal-card {
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.03);
+    border: 1px solid #edf2f7;
+}
+
+.published-article {
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+    margin-bottom: 35px;
+    border: 1px solid #edf2f7;
+}
+
+.published-article .art-tag {
+    display: inline-block;
+    background-color: #00d2ff;
+    color: white;
+    padding: 4px 10px;
+    font-size: 0.8rem;
+    border-radius: 4px;
+    margin-bottom: 10px;
+}
+
+.published-article img {
+    width: 100%;
+    max-height: 400px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin: 15px 0;
+}
+
+.published-article p {
+    color: #4a5568;
+    white-space: pre-wrap;
+}
+
+.btn-read-more {
+    display: inline-block;
+    background-color: #2e3d52;
+    color: white;
+    border: none;
+    padding: 8px 18px;
+    border-radius: 6px;
+    margin-top: 15px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.newsletter-form input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    margin-bottom: 12px;
+}
+
+.btn-submit {
+    width: 100%;
+    background-color: #2e3d52;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.admin-item-row { 
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center; 
+    padding: 12px 0; 
+    border-bottom: 1px solid #edf2f7; 
+}
+
+.btn-edit { background-color: #f1c40f; color: white; border:none; padding: 6px 12px; border-radius:4px; cursor:pointer; font-weight: bold;}
+.btn-delete { background-color: #e74c3c; color: white; border:none; padding: 6px 12px; border-radius:4px; cursor:pointer; margin-left: 5px; font-weight: bold;}
+
+@media (max-width: 768px) {
+    .main-header { flex-direction: column; gap: 15px; }
+    .content-container { flex-direction: column; }
+}
